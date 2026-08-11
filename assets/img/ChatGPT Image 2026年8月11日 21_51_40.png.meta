@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "e5394611-8b77-44ef-bc98-c910f0842b3d",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1254,
+  "height": 1254,
+  "platformSettings": {},
+  "subMetas": {
+    "ChatGPT Image 2026年8月11日 21_51_40": {
+      "ver": "1.0.4",
+      "uuid": "3d151281-8669-4761-9c0e-80ce78449b81",
+      "rawTextureUuid": "e5394611-8b77-44ef-bc98-c910f0842b3d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 3.5,
+      "offsetY": -8.5,
+      "trimX": 19,
+      "trimY": 17,
+      "width": 1223,
+      "height": 1237,
+      "rawWidth": 1254,
+      "rawHeight": 1254,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "98310e89-057c-41da-a113-caf6493920b7",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 2000,
+  "height": 2000,
+  "platformSettings": {},
+  "subMetas": {
+    "千库网_虚线_元素编号11958971": {
+      "ver": "1.0.4",
+      "uuid": "b394c65d-1d4e-4b08-b940-09582b9fb9ea",
+      "rawTextureUuid": "98310e89-057c-41da-a113-caf6493920b7",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 5.5,
+      "offsetY": -96.5,
+      "trimX": 46,
+      "trimY": 1072,
+      "width": 1919,
+      "height": 49,
+      "rawWidth": 2000,
+      "rawHeight": 2000,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
